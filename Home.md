@@ -12,8 +12,7 @@ Welcome to the InternetofThings wiki!
 - Medical
 - Manufacturing
 - Retail, etc
-## [Challenges with IoT - Joel](https://github.com/jechnology/mms142-groupe-2020/blob/main/Challenges.md)
-- Privacy
+## Challenges with IoT - Joel
 - Security, etc
 - Environmental
 ## Real life examples - Gerold, Joshua
